@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>ColombianShoes - Contacto</title>
+  <link rel="stylesheet" href="Colombiashoescss.css">
+
+  <!-- Preloader JS -->
+  <script>
+    window.addEventListener("load", () => {
+      const loader = document.querySelector(".preloader");
+      loader.classList.add("preloader-finish");
+    });
+  </script>
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div class="preloader">
+    <div class="loader-content">
+      <div class="loader-circle"></div>
+      <h1 class="loader-text">Colombian<span>Shoes</span></h1>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Colombian<span>Shoes</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="streetwear.html">Streetwear</a></li>
+        <li><a href="casuales.html">Casuales</a></li>
+        <li><a href="ofertas.html">Ofertas</a></li>
+        <li><a href="contacto.html" class="active">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Sección de contacto -->
+  <section class="sub-gallery">
+    <h2>Contáctanos</h2>
+    <div class="contact-container">
+      <!-- Información -->
+      <div class="contact-info">
+        <p><strong>Correo:</strong> contacto@colombiashoes.com</p>
+        <p><strong>Instagram:</strong> @colombianshoes</p>
+        <p><strong>Teléfono:</strong> +57 300 123 4567</p>
+      </div>
+
+      <!-- Formulario -->
+      <form class="contact-form">
+        <input type="text" placeholder="Nombre" required>
+        <input type="email" placeholder="Correo electrónico" required>
+        <textarea rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+        <button type="submit" class="btn">Enviar Mensaje</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 ColombianShoes - Streetwear Exclusivo</p>
+  </footer>
+
+</body>
+</html>
